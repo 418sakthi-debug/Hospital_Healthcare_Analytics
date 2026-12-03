@@ -61,3 +61,18 @@ Key Features
 
 Author
 SAKTHI SHALOM S
+
+---
+
+---
+
+## Dashboard Preview
+
+### 1. Hospital Healthcare Analytics
+![Main Dashboard](01_Main_Dashboard.png)
+
+### 2. Detailed Hospital Analysis
+![Detailed Analysis](02_Detailed_Hospital_Analysis.png)
+
+### 3. Key Insights
+![Key Insights](03_Key_Insights.png)
